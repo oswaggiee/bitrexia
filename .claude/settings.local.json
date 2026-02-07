@@ -53,7 +53,11 @@
       "Bash(c:/laragon/bin/nodejs/node-v22/node.exe -e \"fetch\\(''http://127.0.0.1:3000/''\\).then\\(r => { console.log\\(''Status:'', r.status\\); return r.text\\(\\); }\\).then\\(html => { const errMatch = html.match\\(/\"\"message\"\":\"\"\\(.*?\\)\"\"/\\); if \\(r_status === 500 && errMatch\\) { console.log\\(''Error:'', errMatch[1].substring\\(0, 300\\)\\); } else { console.log\\(''HTML length:'', html.length\\); console.log\\(''Has title:'', !!html.match\\(/<title/\\)\\); } }\\).catch\\(e => console.error\\(e.message\\)\\); let r_status = 0; fetch\\(''http://127.0.0.1:3000/''\\).then\\(r => { r_status = r.status; return r.text\\(\\); }\\)\")",
       "Bash(c:/laragon/bin/nodejs/node-v22/node.exe:*)",
       "Bash(git init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(xargs:*)",
+      "Bash(ssh:*)",
+      "Bash(scp:*)"
     ]
   }
 }
